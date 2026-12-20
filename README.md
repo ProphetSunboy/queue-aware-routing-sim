@@ -45,7 +45,7 @@ We evaluate the two-dimensional trade-off between:
 
 ### 1. Installation
 ```bash
-git clone https://github.com/<your-username>/queue-aware-routing-sim.git
+git clone https://github.com/ProphetSunboy/queue-aware-routing-sim.git
 cd queue-aware-routing-sim
 pip install -r requirements.txt
 ```
