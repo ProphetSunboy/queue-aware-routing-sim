@@ -1,7 +1,7 @@
 # Balancing Participation and Incentives in Queue-Aware Traffic Routing
 
 Official simulation code, experimental data, and figure generation scripts for the preprint:
-> **Vlad Kapitsa (2026).** *Balancing Participation and Incentives in Queue-Aware Traffic Routing.* Zenodo. `DOI: [Insert Zenodo DOI here]`
+> **Vlad Kapitsa (2026).** *Balancing Participation and Incentives in Queue-Aware Traffic Routing.* Zenodo. `DOI: 10.5281/zenodo.25448338`
 
 ---
 
@@ -73,6 +73,6 @@ If you use this code or data in your research, please cite:
   title        = {Balancing Participation and Incentives in Queue-Aware Traffic Routing},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX}
+  doi          = {10.5281/zenodo.25448338}
 }
 ```
